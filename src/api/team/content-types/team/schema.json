@@ -1,0 +1,41 @@
+{
+	"collectionName": "teams",
+	"info": {
+		"singularName": "team",
+		"pluralName": "teams",
+		"displayName": "Team Member",
+		"description": "Team members"
+	},
+	"options": {
+		"draftAndPublish": true
+	},
+	"pluginOptions": {
+		"i18n": {
+			"localized": true
+		}
+	},
+	"attributes": {
+		"name": {
+			"type": "string",
+			"required": true
+		},
+		"title": {
+			"type": "string"
+		},
+		"bio": {
+			"type": "richtext"
+		},
+		"avatar": {
+			"type": "media",
+			"multiple": false
+		},
+		"socialLinks": {
+			"type": "json"
+		},
+		"order": {
+			"type": "integer"
+		}
+	}
+}
+
+

@@ -1,4 +1,6 @@
-export default ({ env }) => ({
+import type { StrapiEnv } from './types';
+
+export default ({ env }: { env: StrapiEnv }) => ({
   auth: {
     secret: env('ADMIN_JWT_SECRET'),
   },
